@@ -42,12 +42,12 @@ export const InvoiceDisplay = React.forwardRef(({ data, invoiceDetails }, ref) =
               color: "#000",
             }}
           >
-            Book Store
+            Royal Sanitary Store
           </h1>
-          <p style={{ margin: "2px 0", color: "#666" }}>123 Book Street, City</p>
-          <p style={{ margin: "2px 0", color: "#666" }}>Phone: (555) 123-4567</p>
-          <p style={{ margin: "2px 0", color: "#666" }}>Email: info@bookstore.com</p>
-          <p style={{ margin: "2px 0", color: "#666" }}>GSTIN: 00XXXXX0000X0X0</p>
+          <p style={{ margin: "2px 0", color: "#666" }}>Ghos ul Azam, Nadla chock, Near Hanzala Mosque, Multan </p>
+          <p style={{ margin: "2px 0", color: "#666" }}>Phone: 0320-0772636</p>
+          <p style={{ margin: "2px 0", color: "#666" }}>Phone2: 0303-8540852</p>
+          <p style={{ margin: "2px 0", color: "#666" }}>Email: royalsanitaryshop@gmail.com</p>
         </div>
         <div style={{ textAlign: "right" }}>
           <h2 style={{ fontSize: "24px", fontWeight: "bold", margin: "0 0 10px 0" }}>
