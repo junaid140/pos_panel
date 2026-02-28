@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+* {
+  color-scheme: light !important;
+}
+
+input[type=number] {
+  -moz-appearance: textfield; /* Firefox */
+}
+
+/* Thin scrollbar: works in WebKit browsers + Firefox */
+.thin-scrollbar {
+  scrollbar-width: thin;            /* Firefox */
+
+  scrollbar-color: rgba(66, 65, 65, 0.4) transparent; /* Firefox: thumb then track */
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+/* WebKit-based browsers */
+.thin-scrollbar::-webkit-scrollbar {
+  width: 3px;        /* vertical scrollbar thickness */
+  height: 3px;       /* horizontal scrollbar thickness */
+}
+.thin-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(0,0,0,0.35);
+  border-radius: 9999px; /* fully rounded */
+  border: 1px solid transparent; /* gives a gap if track has color */
+  background-clip: padding-box;
+}
+
+/* Optional: subtle hover to make it easier to grab */
+.thin-scrollbar:hover::-webkit-scrollbar-thumb {
+  background-color: rgba(0,0,0,0.6);
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .print-area, .print-area * {
+    visibility: visible;
+  }
+  .backdrop-blur-sm, [class*="blur"] {
+    filter: none !important;
+    backdrop-filter: none !important;
+  }
+}
+
+/* Add this to your existing CSS file */
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Hide everything except the print content */
+  body * {
+    visibility: hidden;
+  }
+  
+  /* Show only the print area */
+  div[ref="printRef"], 
+  div[ref="printRef"] * {
+    visibility: visible !important;
+  }
+  
+  /* Remove any background filters */
+  * {
+    backdrop-filter: none !important;
+    filter: none !important;
+  }
+}
+
+/* Ensure the print area is properly styled */
+.print-content {
+  background: white !important;
+  color: black !important;
+}
